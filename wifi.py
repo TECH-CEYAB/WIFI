@@ -37,7 +37,7 @@ def read_wifi_passwords():
         psk = net.get("psk", "Open/No Password")
         print(f"SSID: {ssid}  -->  Password: {psk}")
 
-if _name_ == "_main_":
+if __name__ == "_main_":
     if not check_root():
         print("Please run this script as root!")
     else:
